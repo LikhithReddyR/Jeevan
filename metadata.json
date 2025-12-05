@@ -1,0 +1,5 @@
+{
+  "name": "JVP Malware Detection System",
+  "description": "Advanced AI-powered malware analysis and threat detection platform using Gemini 2.5 Flash for real-time code, log, and symptom analysis.",
+  "requestFramePermissions": []
+}
